@@ -1,15 +1,16 @@
-Welcome to the manoc wiki!
+Welcome to the Manoc wiki!
 
-Work in progress
+Manoc is a web-based network monitoring/reporting platform designed for moderate to large networks. 
 
-## Testing the GUI
-* create and edit manoc.conf (use contrib/manoc.conf-sample)
+Here are some information it can retrieve and store:
 
-        <"Model::ManocDB">
-         connect_info DBI:SQLite:dbname=manoc.db
-         connect_info manoc
-         connect_info manoc
-        </"Model::ManocDB">
+* connection data from network devices via SNMP
+* ethernet/ip address pairings via a sniffer agent
+* dhcp leases/reservations using a lightweight agent for ISC DHCPD based servers
+* windows domain logons using an agent for syslog-ng to trap snare generated syslog messages
 
-* `perl script/manoc_create_ddl.pl --backend=SQLite | sqlite3 manoc.db`
-* `perl script/manoc_server.pl`
+Data is stored using a SQL database for scalability and speed. 
+
+It's written in Perl using Catalyst, DBIx::Class, Moose and SNMP::Info
+
+This is Manoc 2.0, our community release, still in beta state.
