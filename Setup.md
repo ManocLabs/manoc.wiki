@@ -12,3 +12,5 @@ To start a minimal manoc "server"
 * `perl script/manoc_create_ddl.pl --backend=SQLite | sqlite3 manoc.db`
 * `perl script/manoc_initdb.pl`
 * `perl script/manoc_server.pl`
+
+The initial account is admin with password "admin"
