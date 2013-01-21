@@ -12,5 +12,5 @@ see macros.tt
 
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
-*templates that want to use the plugin dataTable must declare a variable [%use_table=1%]
-*templates that want to use the plugin jExpand must declare a variable [%use_exp_table=1%]
+* templates that want to use the plugin dataTable must declare a variable [%use_table=1%]
+* templates that want to use the plugin jExpand must declare a variable [%use_exp_table=1%]
