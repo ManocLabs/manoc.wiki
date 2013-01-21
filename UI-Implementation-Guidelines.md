@@ -18,6 +18,9 @@ see macros.tt
 ### Popup windows
 * popup windows are rendered using the popup=1 parameter in their URL, mapped to a stash variable popup_mode, honoured by wrapper.tt
 
+### Plugins
+* 
+
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
 * templates that want to use the plugin jExpand must declare a variable [%use_exp_table=1%]
