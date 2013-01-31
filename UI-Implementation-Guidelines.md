@@ -23,6 +23,7 @@ see macros.tt
 * In order to implements new plugins you have to:
   * Create a new folder inside lib/Manoc/Plugin
   * Put inside this folder a class named _Init.pm_ that implements the _load()_ method. This method will be invoked before the creation of the Manoc object and the most important operation that this method will perform is to register himself to the plugin registry
+  * ...
 
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
