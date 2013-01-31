@@ -19,7 +19,10 @@ see macros.tt
 * popup windows are rendered using the popup=1 parameter in their URL, mapped to a stash variable popup_mode, honoured by wrapper.tt
 
 ### Plugins
-* 
+* In this moment the plugin system is used to extend the capabilities of the search engine but is not excluded that in the future the system will be generalized
+* In order to implements new plugins you have to:
+  * Create a new folder inside lib/Manoc/Plugin
+  * Put inside this folder a class named _Init.pm_ that implements the _load()_ method. This method will be invoked before the creation of the Manoc object and the most important operation that this method will perform is to register himself to the plugin registry
 
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
