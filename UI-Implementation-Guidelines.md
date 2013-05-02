@@ -22,8 +22,9 @@ see macros.tt
 * In this moment the plugin system is used to extend the capabilities of the search engine but is not excluded that in the future the system will be generalized
 * In order to implements new plugins you have to:
   * Create a new folder inside lib/Manoc/Plugin
-  * Put inside this folder a class named _Init.pm_ that implements the _load()_ method. This method will be invoked before the creation of the Manoc object and the most important operation that this method will perform is to register himself to the plugin registry
-  * ...
+  * Put inside this folder a class named _Init.pm_ that implements the _load()_ method. This method will be invoked before the creation of the Manoc object and the most important operation that this method will perform is to register himself to the plugin registry calling the utility subroutine _Manoc::_add_plugin(\<plugin_name>, {type => 'search'});_
+  * Create a driver class, that extends Manoc::Search::Driver, named _Driver.pm_ that implements the search's work and returns a number of Manoc::Search::Item objects that represent the result objects. The driver must have a subroutine named "search_\<plugin_name>" (e.g. if the plugin's name is ipphone the subroutine's name will be "search_ipphone").
+  * An Item.pm class, that extends Manoc::Search::Item or Manoc::Search::Item::Group, that describes the searches results of the plugin.
 
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
