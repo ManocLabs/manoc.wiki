@@ -13,4 +13,4 @@ Data is stored using a SQL database for scalability and speed.
 
 It's written in Perl using Catalyst, DBIx::Class, Moose and SNMP::Info
 
-This is Manoc 2.0, our community release, still in beta state.
+This is Manoc 2.1, our community release, still in beta state.
