@@ -9,7 +9,7 @@ To start a minimal manoc "server"
          connect_info manoc
         </"Model::ManocDB">
 
-* create database and tablse
+* create database and tables
  `perl script/manoc_create_ddl.pl --backend=SQLite | sqlite3 manoc.db`
 * init the database
  `perl script/manoc_initdb.pl`
