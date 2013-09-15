@@ -1,6 +1,7 @@
 To start a minimal manoc "server"
 * copy contrib/manoc.conf-sample as manoc.conf 
 * edit the Model::ManocDB to use a sqlite database 
+
         <"Model::ManocDB">
          connect_info DBI:SQLite:dbname=manoc.db
          connect_info manoc
