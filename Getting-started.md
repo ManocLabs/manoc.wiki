@@ -1,5 +1,3 @@
-## Testing the GUI
-
 To start a minimal manoc "server"
 * copy contrib/manoc.conf-sample as manoc.conf 
 * edit the Model::ManocDB to use a sqlite database 
