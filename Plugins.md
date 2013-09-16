@@ -1,4 +1,4 @@
-# How to write a search plugin
+## How to write a search plugin
 1. Create new folder inside lib/Manoc/Plugin/<MyPlugin>
 1. Create class Manoc::Plugin::<MyPlugin>::Init that implements the load() method. 
 This method will be invoked before the creation of the Manoc object and must register himself to the plugin registry calling the utility subroutine Manoc::_add_plugin(<plugin_name>, {type => 'search'});
