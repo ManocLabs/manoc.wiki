@@ -1,10 +1,10 @@
 ## How to write a search plugin
-1. Create new folder inside lib/Manoc/Plugin/**MyPlugin**
-1. Create class Manoc::Plugin::**MyPlugin**::Init that implements the load() method. 
-This method will be invoked before the creation of the Manoc object and must register himself to the plugin registry calling the utility subroutine Manoc::_add_plugin(**myplugin**, {type => 'search'});
+1. Create new folder inside lib/Manoc/Plugin/<i>MyPlugin</i>
+1. Create class Manoc::Plugin::<i>MyPlugin</i>::Init that implements the load() method. 
+This method will be invoked before the creation of the Manoc object and must register himself to the plugin registry calling the utility subroutine Manoc::_add_plugin(<i>myplugin</i>, {type => 'search'});
 1. Create an Item.pm class, that extends Manoc::Search::Item or Manoc::Search::Item::Group, that describes the search results of the plugin.
-1. Create the driver class Manoc::Plugin::**MyPlugin**::Driver, that extends Manoc::Search::Driver.
-This class must implement a method named "search_**myplugin**" (e.g. if the plugin name is ipphone the subroutine name will be "search_ipphone") that adds a list of Manoc::Search::Item objects to the result object representing the result.
+1. Create the driver class Manoc::Plugin::<i>MyPlugin</i>::Driver, that extends Manoc::Search::Driver.
+This class must implement a method named "search_<i>myplugin</i>" (e.g. if the plugin name is ipphone the subroutine name will be "search_ipphone") that adds a list of Manoc::Search::Item objects to the result object representing the result.
 
         sub search_myplugin {
           my ( $self, $query, $result ) = @_;
