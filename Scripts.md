@@ -17,6 +17,7 @@ Initialize the database with defaults values for:
 * username (_admin_) and password (_admin_) for admin user
 * Default VLAN (VLAN 1)
 * Default IPv4 subnet (that ranges from 0.0.0.0 to 255.255.255.255)
+
 ***
 
 ### manoc_ipagent.pl
