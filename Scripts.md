@@ -9,6 +9,7 @@ According with the configuration of the devices he sends snmp query to gather in
 * **VTP** : Cisco VTP infos 
 
 ### manoc_arpsniffer.pl
+The other key piece on which the whole project relies. Usually this script acts like a daemon sniffing ARP request in order to establish MAC-IP addresses correspondences. 
 ### manoc_archiver.pl
 ### manoc_backup.pl
 
