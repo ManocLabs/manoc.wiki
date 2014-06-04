@@ -16,3 +16,6 @@ To start a minimal manoc "server"
  `perl script/manoc_server.pl`
 
 The initial account is admin with password "admin"
+
+Don't forget to setup, and run with cron, scripts needed to get work Manoc!
+See Scripts page on this Wiki.
