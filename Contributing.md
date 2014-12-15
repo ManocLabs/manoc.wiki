@@ -1,11 +1,18 @@
 # Branch Layout
 
 The repository on ManocLbas is divided into several branches:
-* stable/*
+* `stable/*`
+
     The branch from which releases are cut. When making a new major release a new stable/X.YY branch 
     is created at the current position of master. 
-* master
+* `master`
+
     The main development branch against all approved new code should be written against.
+* `topic/*`
+
+    Small branches that are still in progress and target a specific set of features. They can be freely rebased. 
+    Any change or bugfix should be created in a topic branch.
+
 
 # Workflow
 
