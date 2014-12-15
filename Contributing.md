@@ -10,3 +10,9 @@ The repository on ManocLbas is divided into several branches:
 # Workflow
 
 Manoc workflow on GitHub is inspired by the one used by Moose folks so you can read their documentation to learn about the [Development Workflow](https://metacpan.org/pod/Moose::Manual::Contributing#Development-Workflow) 
+
+1. Update your local repository with the latest commits from the official repository
+2. Create a new topic branch, based on the master branch
+3. Hack away
+4. Commit and push the topic branch to your forked repository
+5. Submit a pull request through GitHub for that branch
