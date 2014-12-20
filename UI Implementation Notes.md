@@ -19,12 +19,7 @@ see macros.tt
 Deprecated!! Popup windows are rendered using the popup=1 parameter in their URL, mapped to a stash variable popup_mode, honoured by wrapper.tt
 
 ### Plugins
-* Plugin system is used to extend the capabilities of the search engine but we plan to expend it in the future
-* In order to implements new plugins you have to:
-  * Create a new folder inside lib/Manoc/Plugin
-  * Put inside this folder a class named _Init.pm_ that implements the _load()_ method. This method will be invoked before the creation of the Manoc object and the most important operation that this method will perform is to register himself to the plugin registry calling the utility subroutine _Manoc::_add_plugin(\<plugin_name>, {type => 'search'});_
-  * Create a driver class, that extends Manoc::Search::Driver, named _Driver.pm_ that implements the search's work and returns a number of Manoc::Search::Item objects that represent the result objects. The driver must have a subroutine named "search_\<plugin_name>" (e.g. if the plugin's name is ipphone the subroutine's name will be "search_ipphone").
-  * An Item.pm class, that extends Manoc::Search::Item or Manoc::Search::Item::Group, that describes the searches results of the plugin.
+See the [Plugin Guide](https://github.com/ManocLabs/manoc/wiki/Plugins)
 
 ### Misc
 * if variable "def_tab=x" is passed through the url, the page will be displayed with the tab number x as default
