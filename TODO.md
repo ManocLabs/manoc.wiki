@@ -9,6 +9,7 @@
 * Restyling NetDB pages:
     * VLAN Range same section as VLAN
     * VTP section
+ * Faster datadumper DONE
 
 ### Manoc 2.3
 * REST based Netwalker
