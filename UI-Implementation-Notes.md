@@ -1,3 +1,6 @@
+[ this page should be updated for Manoc 3 ]
+
+
 Manoc UI is based on JQuery, JQueryUI and JQDataTable
 
 ### Global menu and breadcrumb
