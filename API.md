@@ -1,4 +1,4 @@
-[ This page is work in progress ]
+**[ This page is work in progress ]**
 
 This documentation refers to Manoc 3.
 # Client notes
