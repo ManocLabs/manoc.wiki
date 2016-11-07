@@ -1,3 +1,5 @@
+Please note: plugin support has been removed in Manoc 3
+
 ## How to write a search plugin
 1. Create new folder inside lib/Manoc/Plugin/<i>MyPlugin</i>
 1. Create class Manoc::Plugin::<i>MyPlugin</i>::Init that implements the load() method. 
