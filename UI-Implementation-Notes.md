@@ -24,6 +24,31 @@ Forms are created via HTML::Formhandler
 * typeahead
 * bootbox
 
+# CRUD support and Controller Roles
+
+                       +----------------+
+                       |   CommonCRUD   |
+                       +-------+--------+
+                               ^
+                               |
+           +----------------------------------------+
+           |                   |                    |
+    +------+------+    +-------+--------+    +------+------+
+    | ObjectList  |    |    ResultSet   |    | ObjectForm  |
+    +-------------+    +----------------+    +------+------+
+                                                    ^
+                                                    |
+                                             +------+------+
+                                             |   Object    |
+                                             +-------------+
+
+
+* Manoc::ControllerRole::ResultSet - Role for controllers accessing resultset
+* Manoc::ControllerRole::Object - Role for controllers accessing a row
+* Manoc::ControllerRole::ObjectForm - Role for creating/editing a row using a form
+* Manoc::ControllerRole::ObjectList - Role for controllers accessing a list of rows 
+
+
 # TT Utility macros
 
 see macros.tt
