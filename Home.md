@@ -1,8 +1,8 @@
 Welcome to the Manoc wiki!
 
 Manoc is a web-based network monitoring/reporting platform designed for moderate to large networks. 
-It's able to collect and display:
-* Ports status and mac-address associations network devices via SNMP
+
+* Network device status, including ports status and mac-address associations network devices via SNMP 
 * Ethernet/IP address pairings via a sniffer agent
 * DHCP leases/reservations using a lightweight agent for ISC DHCPD based servers
 * users and computer logon in a Windows AD environment, using an agent for syslog-ng to trap snare generated syslog messages
