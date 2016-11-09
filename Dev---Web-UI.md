@@ -16,13 +16,30 @@ Serverside table processins is supported by Manoc::ControllerRole::JQDatatable
 
 # Forms
 
-Forms are created via HTML::Formhandler
+Forms are created via HTML::Formhandler. A few classes and roles has been created in order to streamline form management. 
+
+## Roles
+
+* Manoc::Form::TraitFor::Theme role for enabling Bootstrap3 form rendering with HTML::FormHandler::Widget::Theme::Bootstrap3
+
+* Manoc::Form::TraitFor::SaveButton role for adding a BS3 'Save' button
+
+* Manoc::Form::TraitFor::Horizontal use this role for horizontal forms
+
+* Manoc::Form::TraitFor::CSRF - Role for CSRF in Manoc forms, works together with the auto method in Manoc::Controller::Root and Manoc::CatalystRole::RequestToken
+
+
+## Base class
+
+Most of Manoc forms extends `Manoc::Form::Base` which in turn extends `HTML::FormHandler::Model::DBIC` and includes `Manoc::Form::TraitFor::Theme` and `Manoc::Form::TraitFor::CSRF`. Manoc base form constructor requires a ctx parameter which should be initialized using Catalyst context, in order to get CSRF support working.
 
 # Other goodies
 
 * selectize.js
 * typeahead
 * bootbox
+* Ajax form (experimental) use `('#form-name').manocAjaxForm()`
+* collapsible rows
 
 # CRUD support and Controller Roles
 
