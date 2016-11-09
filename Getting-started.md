@@ -1,3 +1,5 @@
+Note: the docs are being adapted to Manoc 3
+
 # A minimal manoc "server"
 
 * install dependencies using cpanm `cpanm -n --installdeps . --with-feature=sqlite` 
