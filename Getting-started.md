@@ -1,13 +1,6 @@
-To start a minimal manoc "server"
-* copy contrib/manoc.conf-sample as manoc.conf 
-* edit the Model::ManocDB to use a sqlite database 
+# A minimal manoc "server"
 
-        <"Model::ManocDB">
-         connect_info DBI:SQLite:dbname=manoc.db
-         connect_info manoc
-         connect_info manoc
-        </"Model::ManocDB">
-
+* install dependencies using cpanm `cpanm -n --installdeps . --with-feature=sqlite` 
 * create database and tables
  `perl script/manoc_create_ddl.pl --backend=SQLite | sqlite3 manoc.db`
 * init the database
@@ -17,5 +10,30 @@ To start a minimal manoc "server"
 
 The initial account is admin with password "admin"
 
-Don't forget to setup, and run with cron, scripts needed to get work Manoc!
-See Scripts page on this Wiki.
+If you want to enable full SNMP and sniffer features please check our maint/vagrant-setup.sh script.
+
+# Architecture
+                                   +------------+
+     +------------+                |  Archiver  |
+     | Arpsniffer |------+  +------+   Script   |
+     +------------+      |  |      +------------+
+                         |  |
+                         v  v      +-----------+
+     +------------+    +------+    |           |
+     |  Netwalker |    |      |    |   Web UI  |
+     |   Daemon   |--->|  DB  |<---+           |
+     +--+------+--+    |      |    +-----------+
+        |      |       +------+    |  Rest WS  |
+        |SNMP  |                   +-----------+
+        |SSH   |                    ^         ^
+        |etc.. |                    |         |
+        |      |                    |         |
+        v      v                +---+---+ +---+----+
+    Devices  Servers            | DHCPD | | Syslog |
+                                | Agent | | Agent  |
+                                +-------+ +--------+
+
+
+
+
+
